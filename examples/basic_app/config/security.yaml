@@ -1,0 +1,9 @@
+security:
+  enabled: false
+  # Reference the env variable
+  secret_key: "${JWT_SECRET}"
+  algorithm: "HS256"
+  default_policy: "deny_all"
+  public_paths:
+    - "/docs"
+    - "/auth/login"

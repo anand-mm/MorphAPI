@@ -1,0 +1,3 @@
+app_name: "MorphAPI Library"
+# Reference the env variable
+database_url: "${DB_URL}"
